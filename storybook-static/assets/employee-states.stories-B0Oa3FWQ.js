@@ -1,0 +1,25 @@
+import{i as e}from"./preload-helper-D2yxXLVK.js";import{a as t}from"./iframe-ShuNz7yF.js";import{n,t as r}from"./status-badge-CKgMfqYA.js";import{n as i,t as a}from"./reconciliation-banner-BVJpS760.js";import{a as o,n as s,o as c,r as l,t as u}from"./hcm-states-8GS_1yFK.js";function d({label:e,value:t,detail:n,accent:r=`slate`}){let i={slate:`from-slate-900 to-slate-700 text-white`,amber:`from-amber-400 to-orange-400 text-amber-950`,sky:`from-sky-400 to-cyan-300 text-sky-950`};return(0,f.jsxs)(`article`,{className:`rounded-[2rem] bg-gradient-to-br p-5 shadow-sm ${i[r]??i.slate}`,children:[(0,f.jsx)(`p`,{className:`text-xs uppercase tracking-[0.22em] opacity-70`,children:e}),(0,f.jsx)(`p`,{className:`mt-4 text-4xl font-semibold`,children:t}),n?(0,f.jsx)(`p`,{className:`mt-2 text-sm opacity-80`,children:n}):null]})}var f,p=e((()=>{f=t(),d.__docgenInfo={description:``,methods:[],displayName:`MetricCard`,props:{accent:{defaultValue:{value:`"slate"`,computed:!1},required:!1}}}}));function m({state:e}){let t=e.balance,n=e.requests;return(0,h.jsx)(`div`,{className:`min-h-screen bg-[#fffef8] p-8`,children:(0,h.jsxs)(`div`,{className:`mx-auto max-w-6xl space-y-6`,children:[(0,h.jsxs)(`div`,{className:`grid gap-4 lg:grid-cols-3`,children:[(0,h.jsx)(d,{label:`Available`,value:t?`${t.availableHours}h`:`--`,detail:`Employee: ${u.name}`,accent:`slate`}),(0,h.jsx)(d,{label:`Pending`,value:t?`${t.pendingHours}h`:`--`,detail:`Pending approval hours`,accent:`amber`}),(0,h.jsx)(d,{label:`Session State`,value:e.isLoading?`Loading`:`Active`,detail:`Storybook state proof`,accent:`sky`})]}),(0,h.jsx)(a,{title:e.banner?.title,message:e.banner?.message,tone:e.banner?.tone,badge:e.banner?.badge}),(0,h.jsxs)(`section`,{className:`rounded-[2rem] bg-white p-6 shadow-sm`,children:[(0,h.jsxs)(`div`,{className:`flex items-center justify-between`,children:[(0,h.jsxs)(`div`,{children:[(0,h.jsx)(`p`,{className:`text-sm text-slate-500`,children:`Employee view`}),(0,h.jsx)(`h2`,{className:`text-2xl font-semibold`,children:u.name})]}),(0,h.jsx)(r,{tone:e.isFetching?`revalidating`:`fresh`,children:e.isLoading?`Loading`:e.isFetching?`Revalidating`:`Fresh`})]}),(0,h.jsxs)(`div`,{className:`mt-6 rounded-3xl bg-slate-950 p-5 text-white`,children:[(0,h.jsx)(`p`,{className:`text-xs uppercase tracking-[0.22em] text-sky-200`,children:`Request history`}),(0,h.jsxs)(`div`,{className:`mt-4 space-y-3`,children:[e.isLoading?(0,h.jsx)(`p`,{className:`text-sm text-slate-300`,children:`Loading request history...`}):null,!e.isLoading&&!n.length?(0,h.jsx)(o,{title:`No requests yet`,message:`This story demonstrates the empty history state.`}):null,n.map(e=>(0,h.jsxs)(`article`,{className:`rounded-3xl border border-white/10 bg-white/5 p-4`,children:[(0,h.jsxs)(`div`,{className:`flex items-center justify-between gap-3`,children:[(0,h.jsxs)(`div`,{children:[(0,h.jsx)(`p`,{className:`font-semibold`,children:e.type}),(0,h.jsxs)(`p`,{className:`text-sm text-slate-300`,children:[e.startDate,` to `,e.endDate]})]}),(0,h.jsx)(r,{tone:e.optimistic?`pending`:e.status===`rejected`?`rejected`:e.status===`approved`?`approved`:`pending`,children:e.optimistic?`Pending sync`:e.status})]}),(0,h.jsx)(`p`,{className:`mt-3 text-sm text-slate-300`,children:e.reason})]},e.id))]})]})]})]})})}var h,g,_,v,y,b,x,S,C;e((()=>{h=t(),p(),i(),n(),c(),l(),g={title:`Employee/State Matrix`,component:m},_={args:{state:s.loading}},v={args:{state:s.fresh}},y={args:{state:s.optimisticPending}},b={args:{state:s.rolledBack}},x={args:{state:s.silentlyWrong}},S={args:{state:s.refreshedMidSession}},_.parameters={..._.parameters,docs:{..._.parameters?.docs,source:{originalSource:`{
+  args: {
+    state: employeeStateFixtures.loading
+  }
+}`,..._.parameters?.docs?.source}}},v.parameters={...v.parameters,docs:{...v.parameters?.docs,source:{originalSource:`{
+  args: {
+    state: employeeStateFixtures.fresh
+  }
+}`,...v.parameters?.docs?.source}}},y.parameters={...y.parameters,docs:{...y.parameters?.docs,source:{originalSource:`{
+  args: {
+    state: employeeStateFixtures.optimisticPending
+  }
+}`,...y.parameters?.docs?.source}}},b.parameters={...b.parameters,docs:{...b.parameters?.docs,source:{originalSource:`{
+  args: {
+    state: employeeStateFixtures.rolledBack
+  }
+}`,...b.parameters?.docs?.source}}},x.parameters={...x.parameters,docs:{...x.parameters?.docs,source:{originalSource:`{
+  args: {
+    state: employeeStateFixtures.silentlyWrong
+  }
+}`,...x.parameters?.docs?.source}}},S.parameters={...S.parameters,docs:{...S.parameters?.docs,source:{originalSource:`{
+  args: {
+    state: employeeStateFixtures.refreshedMidSession
+  }
+}`,...S.parameters?.docs?.source}}},C=[`Loading`,`Fresh`,`OptimisticPending`,`OptimisticRolledBack`,`HcmSilentlyWrong`,`BalanceRefreshedMidSession`]}))();export{S as BalanceRefreshedMidSession,v as Fresh,x as HcmSilentlyWrong,_ as Loading,y as OptimisticPending,b as OptimisticRolledBack,C as __namedExportsOrder,g as default};
